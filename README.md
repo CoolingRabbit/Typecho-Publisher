@@ -99,7 +99,7 @@ operating manual for publishing to my Typecho blog. The CLI tool is
 typecho-publisher-skill/typecho-cli (Python 3, no dependencies).
 
 My blog connection info:
-- Blog URL: https://www.example.com
+- Blog URL: `https://www.example.com`
 - API Token: <paste the token issued in Admin → Manage → AI Token>
 
 Save them to ~/.config/typecho-cli/config.json in this format:
@@ -135,7 +135,7 @@ Typecho-Publisher/
 ├── docs/
 │   ├── README.zh-CN.md    ← Full Chinese documentation
 │   └── CHANGELOG.md       ← Version history & release notes
-├── LICENSE                ← Apache-2.0
+├── LICENSE                ← MIT
 ├── .gitignore
 └── README.md              ← This file
 ```
@@ -144,6 +144,6 @@ Typecho-Publisher/
 
 ## License
 
-[Apache-2.0](LICENSE)
+[MIT](LICENSE)
 
 Copyright (c) 2026 CoolingRabbit
